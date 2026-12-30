@@ -102,7 +102,7 @@ export function BookingForm({ rooms }: BookingFormProps) {
             Select a room
           </option>
           {rooms.map((room) => (
-            <option key={room.id} value={room.id} id={roomId}>
+            <option key={room.id} value={room.id}>
               {room.name} · up to {room.capacity} guests
             </option>
           ))}
